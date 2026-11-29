@@ -39,7 +39,7 @@ No custom hardware. Everything is off the shelf, on purpose.
 
 ## Status
 
-Weeks 1 to 4 are done (as of November 25, 2026). Week 1 explained what a LeRobot dataset is. Week 2 built the nine-check PySpark profiler and found that community datasets carry empty success labels. Week 3 generated its own dataset: 1,050 PushT episodes on a laptop, 36 of them success-labeled by the physics engine. Week 4 dissected Open X-Embodiment and DROID in their RLDS format and found that the format standardizes storage, not schema. Full ingestion of those sources moved to Week 10, where a training workload needs it. Week 5 starts episode quality scoring.
+Weeks 1 to 5 are done (as of November 29, 2026). Week 1 explained what a LeRobot dataset is. Week 2 built the nine-check PySpark profiler and found that community datasets carry empty success labels. Week 3 generated its own dataset: 1,050 PushT episodes on a laptop, 36 of them success-labeled by the physics engine. Week 4 dissected Open X-Embodiment and DROID in their RLDS format and found that the format standardizes storage, not schema. Full ingestion of those sources moved to Week 10, where a training workload needs it. Week 5 scored every episode from 0 to 100 on stillness, smoothness and timing, without reading the success flag. All 36 simulator-flagged episodes of the generated dataset rank in the top 50 by that score. Week 6 trains the first policy.
 
 | Weeks | Focus |
 |---|---|
