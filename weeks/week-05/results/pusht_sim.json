@@ -1,0 +1,33 @@
+{
+  "dataset": "pusht_sim",
+  "fps": 10.0,
+  "episodes": 1050,
+  "frames": 310759,
+  "action_size": 2,
+  "idle_episodes": 0,
+  "success_episodes": 36,
+  "median_idle_frac": 0.0,
+  "median_jerk_norm": 0.807405,
+  "median_path_len": 79736.43,
+  "median_quality_score": 60.0,
+  "timestamp_mismatch_frames": 0,
+  "dropped_frames": 0,
+  "per_task": {
+    "diffusion": {
+      "idle_frac": 0.0,
+      "jerk_norm": 0.0071,
+      "path_len": 2076.8199,
+      "quality_score": 94.3286
+    },
+    "random policy": {
+      "idle_frac": 0.0,
+      "jerk_norm": 0.809,
+      "path_len": 79881.2945,
+      "quality_score": 60.0
+    }
+  },
+  "pass_test": {
+    "successes_in_top_50": 36,
+    "required": 36
+  }
+}

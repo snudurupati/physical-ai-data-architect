@@ -1,0 +1,23 @@
+{
+  "dataset": "so101_pickplace_success_120_v2",
+  "fps": 30.0,
+  "episodes": 120,
+  "frames": 43102,
+  "action_size": 6,
+  "idle_episodes": 0,
+  "success_episodes": null,
+  "median_idle_frac": 0.3073,
+  "median_jerk_norm": 0.002661,
+  "median_path_len": 514.14,
+  "median_quality_score": 97.87,
+  "timestamp_mismatch_frames": 0,
+  "dropped_frames": 0,
+  "per_task": {
+    "Pick up the orange cube and place it on the black X marker with the white background": {
+      "idle_frac": 0.3073,
+      "jerk_norm": 0.0027,
+      "path_len": 514.137,
+      "quality_score": 97.871
+    }
+  }
+}

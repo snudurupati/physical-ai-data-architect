@@ -1,0 +1,35 @@
+{
+  "dataset": "record-pick-and-place-so101",
+  "fps": 30.0,
+  "episodes": 188,
+  "frames": 88161,
+  "action_size": 6,
+  "idle_episodes": 5,
+  "success_episodes": null,
+  "median_idle_frac": 0.0844,
+  "median_jerk_norm": 0.002129,
+  "median_path_len": 609.9,
+  "median_quality_score": 98.28,
+  "timestamp_mismatch_frames": 0,
+  "dropped_frames": 0,
+  "per_task": {
+    "Pick the black cube, and place it in the pink box.": {
+      "idle_frac": 0.1089,
+      "jerk_norm": 0.002,
+      "path_len": 788.6821,
+      "quality_score": 98.3588
+    },
+    "Pick the blue cube, and place it in the pink box.": {
+      "idle_frac": 0.0809,
+      "jerk_norm": 0.0021,
+      "path_len": 608.9878,
+      "quality_score": 98.2784
+    },
+    "Pick the green cube, and place it in the pink box.": {
+      "idle_frac": 0.3775,
+      "jerk_norm": 0.0016,
+      "path_len": 501.64,
+      "quality_score": 97.4361
+    }
+  }
+}
