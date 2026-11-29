@@ -55,6 +55,7 @@ Each week has its own folder under [weeks/](weeks/), with a setup prompt and the
 - [Week 2: Rediscovering the Joy of Data Engineering with Robotics](weeks/week-02/) — [video](https://youtu.be/VwRug6vfmGI)
 - [Week 3: I Generated 1,000 Robot Episodes Because I Could Not Write a Policy](weeks/week-03/)
 - [Week 4: Two Robot Datasets, One Format, Zero Shared Schemas](weeks/week-04/)
+- [Week 5: Data Quality for Robots: What Bad Demos Look Like](weeks/week-05/)
 
 ## What this is not
 
