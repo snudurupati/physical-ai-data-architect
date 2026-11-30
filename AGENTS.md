@@ -61,6 +61,22 @@ Start from these paths. Do not search the disk for them.
 
 The author corrects violations with the rule number, for example "rule 3". The agent rewrites that sentence immediately.
 
+## Video scripts (WeekN/ in the vault, mandatory for every week)
+
+The author records from the script. Follow the author's flow exactly:
+
+1. **A hook.** Open with a quote, a result, or an insight. Never open with a plain setup. Check Week 3 (the Denis Noble / Turing quote) and Week 5 (the Deming quote) as models. Stating the measured result up front is allowed and strong.
+2. **The turning point.** The one idea the week turned on, told as cause and effect. This is where the key measurement lands.
+3. **A genuine takeaway.** One lesson the viewer can carry away. Name the assumption it broke.
+4. **Conclusion.** Key takeaways, what the video does not claim, next week, CTA.
+
+Hard rules, from the author:
+
+- No recaps. Never open a video by summarizing previous weeks. Reference a past finding only when the current point needs it.
+- Mix facecam and demo. Demo steps show real code blocks and the expected output, copied from the pre-run notebook. A step that says "run the cell" without the code and the output is incomplete.
+- Every spoken line obeys the Writing style and Sentence gate above. The author rejected a draft that ignored ASD-STE100.
+- Keep the fixed sections: title options, the viewer, the viewer's question, the promise, what this video does not claim, the aha table, the recording flow, numbered steps with *Facecam* / *VS Code* / *Terminal* markers, recording prerequisites, recovery steps, sources with a checked date.
+
 ## Starting a week: the phrase "start week-NN"
 
 That phrase means one thing: coach the author through that week. It never means: build the week.
