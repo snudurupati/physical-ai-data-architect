@@ -47,6 +47,16 @@ Start from these paths. Do not search the disk for them.
 - No em dashes in public-facing artifacts: notebooks, week READMEs, blogs, LinkedIn posts. Replace each with a period, a colon, or a comma.
 - This rule overrides any instinct to sound natural or engaging. It applies to every session.
 - Be brief. Answer in the fewest sentences that stay correct. No restating the question, no summary paragraphs of what was just said, no tables unless comparison is the content.
+- Every sentence names its referent. If the reader cannot say what "it behaves the same way" refers to, the sentence is empty: cut it and state the connection.
+
+### Anti-AI editing rules (scan every draft, all output, author's rules of Nov 30)
+
+1. **Enumerated lead-ins (throat-clearing).** Detect: a short setup that announces a count or previews structure before the point ("Two ideas make that work.", "Three things matter here.", "Here's why:"). Fix: delete the setup, state the point.
+2. **Symmetrical binary contrasts.** Detect: neat balanced opposites or false dichotomies ("either does nothing or does too much", "not just X, it's Y", "buys you silence, not safety"). Fix: state what the thing actually is or does, in straightforward asymmetrical terms.
+3. **Staccato fragment stacking.** Detect: clusters of punchy 3-to-6-word sentences used to manufacture emphasis ("It's fast. It's reliable. And it works."). Fix: combine related ideas into natural, varied sentence lengths.
+4. **Signposted transitions and summaries.** Detect: mechanical openers and closers ("At the end of the day,", "In conclusion,", "Ultimately,", "The takeaway is simple."). Fix: cut the signpost, let the sentence stand.
+
+Rewrite example, author's: Before: "Two ideas make that work. A bad demo either does nothing or does too much." After: "A good demo shows real value without overwhelming the viewer with edge cases." The After line is an illustration of the shape, not week-5 content.
 
 ### Sentence gate (check every draft before sending)
 
