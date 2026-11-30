@@ -63,9 +63,15 @@ The author corrects violations with the rule number, for example "rule 3". The a
 
 ## Video scripts (WeekN/ in the vault, mandatory for every week)
 
+Write every script, blog, and LinkedIn post in the author's voice, per
+[Voice-Profile.md](/Users/snudurupati/Vaults/Buddhi/Projects/Mara-Manishi/Voice-Profile.md)
+in the vault root. The author's voice governs spoken lines and prose; it overrides the agent's
+habits. ASD-STE100 still governs the agent's own writing: repo READMEs, notebook prose, agent
+messages. The author rejected AI-flavored drafts twice; re-read the voice profile before writing.
+
 The author records from the script. Follow the author's flow exactly:
 
-1. **A hook.** Open with a quote, a result, or an insight. Never open with a plain setup. Check Week 3 (the Denis Noble / Turing quote) and Week 5 (the Deming quote) as models. Stating the measured result up front is allowed and strong.
+1. **A hook.** Open with a quote, a result, or an insight. Never open with a plain setup. Check Week 3 (the Denis Noble / Turing quote) and Week 5 (the Dijkstra "Humble Programmer" quote) as models. Research the quote's provenance first; the author rejected the weak Deming hook. Stating the measured result up front is allowed and strong.
 2. **The turning point.** The one idea the week turned on, told as cause and effect. This is where the key measurement lands.
 3. **A genuine takeaway.** One lesson the viewer can carry away. Name the assumption it broke.
 4. **Conclusion.** Key takeaways, what the video does not claim, next week, CTA.
@@ -74,7 +80,7 @@ Hard rules, from the author:
 
 - No recaps. Never open a video by summarizing previous weeks. Reference a past finding only when the current point needs it.
 - Mix facecam and demo. Demo steps show real code blocks and the expected output, copied from the pre-run notebook. A step that says "run the cell" without the code and the output is incomplete.
-- Every spoken line obeys the Writing style and Sentence gate above. The author rejected a draft that ignored ASD-STE100.
+- Spoken lines are the author's voice per Voice-Profile.md, not STE. They must still parse on first hearing, and carry no em dashes. Agent-written prose (everything not spoken) obeys the Writing style and Sentence gate. The author rejected a draft that ignored ASD-STE100 and drafts written in AI flavor.
 - Keep the fixed sections: title options, the viewer, the viewer's question, the promise, what this video does not claim, the aha table, the recording flow, numbered steps with *Facecam* / *VS Code* / *Terminal* markers, recording prerequisites, recovery steps, sources with a checked date.
 
 ## Starting a week: the phrase "start week-NN"
