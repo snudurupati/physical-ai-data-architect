@@ -108,29 +108,39 @@ Boot sequence, in this order, before any other action:
 6. Read `git log --oneline -15` and `git tag`. Confirm the expected `week-NN` tag exists.
 7. Check the working tree with `git status --short`. Report any change to a tagged week's files. Do not revert it on your own.
 
-Then reply with the week briefing. The briefing is the whole reply. Nothing else.
+Then reply with the Week Overview only. The overview is the whole reply. Nothing else.
 
-### The week briefing
+### The week overview (the "start week-NN" reply)
 
-The test: a reader who has not opened this repo in three weeks can act on it. The author is a
-senior data engineer with no robotics background. Judge every sentence against that reader.
+The test: a reader who has not opened this repo in three weeks understands the week and can name
+the first step. The author is a senior data engineer with no robotics background. Judge every
+sentence against that reader. The overview is a map, not the territory. It carries no command, no
+code, no file contents, and no per-step detail. The author asks to go deeper.
 
-Required order:
+Give three blocks, in this order, and nothing else:
 
-1. **What this week is.** Two or three plain sentences. Name the thing the author writes, and
-   say what a person does with the result. Use no term that needs prior repo context.
-2. **Why the arc needs it.** Name the later week that consumes this week's output. Say what
-   that week cannot do without it. One short paragraph.
-3. **What you hold at the end.** Every deliverable with its full path, and one sentence on
-   what the file contains.
-4. **The pass test.** The exact check that says this week worked. Give the numbers to compare,
-   the file or column each number comes from, and the number the author must beat.
-5. **The steps.** State the count. Number them. Every step names: the file or notebook it
-   happens in, what the author types or runs, the output they should see, and how they tell
-   the output is right. A step the author cannot start is not a step. Keep to six.
-6. **One question.** One. It must make the author reason, not guess a tool name.
+1. **Overview: what this week is.** Two or three plain sentences. Name the thing the author
+   writes, and say what a person does with the result. Use no term that needs prior repo context.
+2. **Overarching goal.** Name the deliverable and the one number the author must produce, with
+   its range and unit. Name the later week that consumes this week's output, and say what that
+   week cannot do without it. Keep it short.
+3. **The steps at a glance.** State the count, then give one numbered line per step, six or
+   fewer. Each line names the step and its one-line purpose. Show no command, no code, no file
+   contents, and no expected output here. A line the author cannot picture is not a line.
 
-Rules for briefing text:
+End the overview with one line: tell the author to say "go" to get Step 1 in full.
+
+### The step-by-step detail (on the author's "go")
+
+When the author asks to go, coach one step at a time. Never send all steps at once. Each turn
+gives exactly one step: the file or notebook it happens in, what the author types or runs (the
+full line, never `...`), the output they should see, and how they tell the output is right. Give
+the reasoning question inside the first step hand-off; make it make the author reason, not guess a
+tool name. Keep the pass test in hand (the numbers to compare, the file or column each number
+comes from, and the number the author must beat), and state it at the step where a number is read.
+A step the author cannot start is not a step.
+
+Rules for the overview text and for the step-by-step text:
 
 - Define a term in the same sentence or the next one, before you use it a second time.
 - Do not use repo shorthand as a noun. Forbidden until defined in the same message: "the bar",
@@ -139,16 +149,16 @@ Rules for briefing text:
   "canonical", "harness", "drift", "tautology", "validate", "score" (give its range and unit),
   "the two", "both".
 - No bare "this", "these", "that", "it", "both". Every one carries a noun.
-- A step must not use a term the briefing has not defined, and must not name a file the
-  briefing has not shown.
+- A step must not use a term the overview or an earlier step has not defined, and must not name
+  a file the overview or an earlier step has not shown.
 - Never compress an explanation into a phrase. Write the cause and the effect as two sentences.
   Say who or what computes each value, and where the value comes from.
 - Explain a missing or impossible metric in plain cause and effect. Do not just report it.
 - Never put `...` or "etc." in an instruction. Show the full line.
 
 Failure signals: the author asks what the week is, says they are confused, or cannot name the
-first step. On any of these, the briefing failed. Rewrite it from scratch. Do not add detail to
-the broken one, and do not defend it.
+first step. On any of these, the overview failed. Rewrite the overview from scratch. Do not add
+detail to the broken one, and do not defend it.
 
 A goal created for a week must be a coaching goal. Name the split inside the objective: the
 agent teaches, reviews, and unsticks; the author writes the code and runs the notebooks. An
