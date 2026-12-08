@@ -1,0 +1,16 @@
+{
+  "repo_id": "hbseong/record-pick-and-place-so101",
+  "checkpoint": "weeks/week-06/checkpoints/act_so101/checkpoints/last/pretrained_model",
+  "heldout_episodes": [
+    169,
+    187
+  ],
+  "train_sample": "first 3000 samples of episodes 0-168",
+  "train_log_final_loss_for_reference": 0.144,
+  "train_sample_samples": 3000,
+  "train_sample_l1_per_element": 0.26421996026330696,
+  "train_sample_mse_per_element": 0.1685873794643589,
+  "heldout_samples": 8834,
+  "heldout_l1_per_element": 0.25089143095269995,
+  "heldout_mse_per_element": 0.1831874148883579
+}
