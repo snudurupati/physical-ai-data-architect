@@ -33,13 +33,13 @@ So this repo is about the footage. Specifically:
 | Onboard compute | Raspberry Pi 5, 16GB |
 | Data | LeRobot Hub, Open X-Embodiment, DROID |
 | Data tooling | Polars, DuckDB, Parquet |
-| Policies | ACT (trains on the Mac), SmolVLA (fine-tuned on a rented GPU) |
+| Policies | ACT (trained on a DGX Spark), SmolVLA (fine-tuned on a rented GPU) |
 
 No custom hardware. Everything is off the shelf, on purpose.
 
 ## Status
 
-Weeks 1 to 5 are done (as of November 29, 2026). Week 1 explained what a LeRobot dataset is. Week 2 built the nine-check PySpark profiler and found that community datasets carry empty success labels. Week 3 generated its own dataset: 1,050 PushT episodes on a laptop, 36 of them success-labeled by the physics engine. Week 4 dissected Open X-Embodiment and DROID in their RLDS format and found that the format standardizes storage, not schema. Full ingestion of those sources moved to Week 10, where a training workload needs it. Week 5 scored every episode from 0 to 100 on stillness, smoothness and timing, without reading the success flag. All 36 simulator-flagged episodes of the generated dataset rank in the top 50 by that score. Week 6 trains the first policy.
+Weeks 1 to 6 are done (as of December 10, 2026). Week 1 explained what a LeRobot dataset is. Week 2 built the nine-check PySpark profiler and found that community datasets carry empty success labels. Week 3 generated its own dataset: 1,050 PushT episodes on a laptop, 36 of them success-labeled by the physics engine. Week 4 dissected Open X-Embodiment and DROID in their RLDS format and found that the format standardizes storage, not schema. Full ingestion of those sources moved to Week 10, where a training workload needs it. Week 5 scored every episode from 0 to 100 on stillness, smoothness and timing, without reading the success flag. All 36 simulator-flagged episodes of the generated dataset rank in the top 50 by that score. Week 6 trained ACT twice on a DGX Spark. The PushT policy failed every rollout: 0 successes in 50 episodes, best target coverage 0.065 against the 0.95 rule. 1,000 of its 1,050 training episodes come from a random policy. The SO-101 policy generalized: held-out action error measured 0.251 against 0.264 on seen samples. The Week 5 quality score called both outcomes before training: median 60.0 on the failing pool, 98.28 on the generalizing pool. 70,000 extra training steps on the bad data moved the eval reward by 0.001. Week 7 runs the curation experiment: drop the bottom 30% of PushT episodes by quality score, retrain, compare.
 
 | Weeks | Focus |
 |---|---|
@@ -51,11 +51,12 @@ Weeks 1 to 5 are done (as of November 29, 2026). Week 1 explained what a LeRobot
 
 Each week has its own folder under [weeks/](weeks/), with a setup prompt and the code from that week's video.
 
-- [Week 1: Modern Robotics is a Data Engineering Problem](weeks/week-01/) — [video](https://youtu.be/l39jyk14hJA)
-- [Week 2: Rediscovering the Joy of Data Engineering with Robotics](weeks/week-02/) — [video](https://youtu.be/VwRug6vfmGI)
+- [Week 1: Modern Robotics is a Data Engineering Problem](weeks/week-01/) ([video](https://youtu.be/l39jyk14hJA))
+- [Week 2: Rediscovering the Joy of Data Engineering with Robotics](weeks/week-02/) ([video](https://youtu.be/VwRug6vfmGI))
 - [Week 3: I Generated 1,000 Robot Episodes Because I Could Not Write a Policy](weeks/week-03/)
 - [Week 4: Two Robot Datasets, One Format, Zero Shared Schemas](weeks/week-04/)
 - [Week 5: Data Quality for Robots: What Bad Demos Look Like](weeks/week-05/)
+- [Week 6: I Trained My First Robot Policy. It Scored Zero.](weeks/week-06/)
 
 ## What this is not
 
